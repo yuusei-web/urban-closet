@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>URBAN CLOSET | 都市で生きる人の、新しいワードローブ</title>
+  <meta name="description" content="URBAN CLOSET（アーバンクローゼット）の2025 SPRING COLLECTION。ミニマル・モード・ジェンダーレスなユニセックスウェアを紹介する、デモ用のEC風サイトです。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <main id="main">
+    <!-- ヒーロー -->
+    <section class="hero" aria-label="2025 SPRING COLLECTION">
+      <img src="assets/img/editorial/hero-color.jpg" alt="キャメルのロングコートとオリーブのパンツで街を歩くモデル" width="1600" height="893" fetchpriority="high">
+      <div class="hero__text">
+        <p class="hero__eyebrow en">2025 SPRING COLLECTION</p>
+        <h1 class="hero__title">新しい日常を、纏う。</h1>
+        <a class="btn btn--light" href="products.html">SHOP NOW</a>
+      </div>
+    </section>
+
+    <!-- 新着商品 -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title en">NEW ARRIVALS</h2>
+          <a class="text-link" href="products.html">VIEW ALL</a>
+        </div>
+        <div class="grid grid--4" id="newArrivals"></div>
+      </div>
+    </section>
+
+    <!-- ブランドコンセプト -->
+    <section class="section section--soft concept-section">
+      <div class="wrap concept">
+        <div class="concept__img reveal"><img src="assets/img/editorial/concept-color.jpg" alt="オリーブのジャケットにクリームのニットを合わせた人物" width="1289" height="1600" loading="lazy"></div>
+        <div class="reveal">
+          <p class="eyebrow en">CONCEPT</p>
+          <h2 class="concept__big">A NEW WARDROBE<br>FOR CITY LIFE.</h2>
+          <p class="concept__jp">都市で生きる人の、新しいワードローブ。</p>
+          <p class="concept__txt">流行を追うよりも、毎日に自然となじむこと。性別や年齢を問わず、手に取った人それぞれの着こなしが生まれる服を、ていねいな素材とシルエットでつくっています。</p>
+          <a class="text-link" href="about.html">ABOUT US</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ルックブックプレビュー -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title en">LOOKBOOK</h2>
+          <a class="text-link" href="lookbook.html">VIEW ALL</a>
+        </div>
+        <div class="lb-prev reveal">
+          <a href="lookbook.html"><img src="assets/img/editorial/look-2.jpg" alt="キャメルのジャケットを羽織ってスツールに座る人物" width="1200" height="1800" loading="lazy"></a>
+          <a href="lookbook.html"><img src="assets/img/editorial/look-3.jpg" alt="ブラウンのレザージャケットを着た男性のポートレート" width="1200" height="1408" loading="lazy"></a>
+          <a href="lookbook.html"><img src="assets/img/editorial/look-olive.jpg" alt="オリーブのフィールドジャケットで街を歩く人物" width="1073" height="1600" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ニュースレター -->
+    <section class="section section--soft">
+      <div class="wrap">
+        <div class="news">
+          <h2 class="section-title en">STAY UPDATED</h2>
+          <p>新着商品やコレクション情報をお届けする想定のフォームです。<br>※ デモ用のため、実際の登録は行われません。</p>
+          <form id="newsForm" novalidate>
+            <div class="field-row">
+              <label class="sr-only" for="newsEmail">メールアドレス</label>
+              <input id="newsEmail" type="email" placeholder="メールアドレス" autocomplete="email">
+              <button type="submit">SUBSCRIBE</button>
+            </div>
+            <p class="msg" id="newsMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

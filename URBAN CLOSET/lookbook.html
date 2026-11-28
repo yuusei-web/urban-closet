@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LOOKBOOK | URBAN CLOSET</title>
+  <meta name="description" content="URBAN CLOSETの2025 SPRING COLLECTION LOOKBOOK。写真をクリックして拡大表示できます。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="lookbook">
+  <main id="main">
+    <div class="wrap">
+      <div class="lb-title">
+        <h1 class="en">2025 SPRING</h1>
+        <p class="en">COLLECTION LOOKBOOK</p>
+      </div>
+      <div class="masonry" id="masonry"></div>
+    </div>
+  </main>
+
+  <!-- ライトボックス -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+    <div class="lightbox__stage"><img id="lbImg" src="" alt=""></div>
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button class="lb-btn lb-prev-btn" id="lbPrev" type="button" aria-label="前の写真"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+    <button class="lb-btn lb-next-btn" id="lbNext" type="button" aria-label="次の写真"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+    <p class="lb-count" id="lbCount" aria-live="polite"></p>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CONTACT | URBAN CLOSET</title>
+  <meta name="description" content="URBAN CLOSETへのお問い合わせ。よくある質問もご確認いただけます。（デモ用フォーム）">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <main id="main">
+    <div class="wrap">
+      <div class="page-title">
+        <h1 class="en">CONTACT</h1>
+        <p>商品やサイズ、ご注文についてのご質問はこちらからどうぞ。</p>
+      </div>
+      <div class="contact">
+        <div>
+          <form class="form" id="contactForm" novalidate>
+            <div class="demo-note">このフォームはデモ用です。入力内容のチェックのみを行い、実際のメール送信は行いません。</div>
+            <div class="field">
+              <label for="cName">氏名<em>必須</em></label>
+              <input id="cName" name="name" type="text" autocomplete="name" aria-describedby="eName">
+              <p class="err" id="eName"></p>
+            </div>
+            <div class="field">
+              <label for="cEmail">メールアドレス<em>必須</em></label>
+              <input id="cEmail" name="email" type="email" autocomplete="email" aria-describedby="eEmail">
+              <p class="err" id="eEmail"></p>
+            </div>
+            <div class="field">
+              <label for="cType">お問い合わせ種別<em>必須</em></label>
+              <select id="cType" name="type" aria-describedby="eType">
+                <option value="">選択してください</option>
+                <option>商品について</option>
+                <option>注文について</option>
+                <option>サイズ・返品について</option>
+                <option>その他</option>
+              </select>
+              <p class="err" id="eType"></p>
+            </div>
+            <div class="field">
+              <label for="cMsg">お問い合わせ内容<em>必須</em></label>
+              <textarea id="cMsg" name="message" aria-describedby="eMsg"></textarea>
+              <p class="err" id="eMsg"></p>
+            </div>
+            <div>
+              <button class="btn" type="submit">SEND</button>
+              <p class="msg" id="formResult" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside>
+          <section class="faq" aria-labelledby="faqTitle">
+            <h2 id="faqTitle" class="en">FAQ</h2>
+            <div class="faq__item">
+              <button class="faq__q" type="button" aria-expanded="false" aria-controls="a1">商品の配送にはどのくらい時間がかかりますか？</button>
+              <div class="faq__a" id="a1" aria-hidden="true"><div><p>（サンプル文）ご注文からお届けまでの目安をご案内する想定の項目です。実際の配送日数は、正式な運用開始時に確定します。</p></div></div>
+            </div>
+            <div class="faq__item">
+              <button class="faq__q" type="button" aria-expanded="false" aria-controls="a2">サイズ選びに迷った場合はどうすればよいですか？</button>
+              <div class="faq__a" id="a2" aria-hidden="true"><div><p>（サンプル文）各商品ページのサイズガイドをご参照ください。お手持ちの服の寸法と比べると選びやすくなります。ご不明な点はお問い合わせください。</p></div></div>
+            </div>
+            <div class="faq__item">
+              <button class="faq__q" type="button" aria-expanded="false" aria-controls="a3">返品や交換はできますか？</button>
+              <div class="faq__a" id="a3" aria-hidden="true"><div><p>（サンプル文）返品・交換の条件については、正式な運用開始時にご案内する予定です。現在はデモサイトのため、実際の受付は行っていません。</p></div></div>
+            </div>
+            <div class="faq__item">
+              <button class="faq__q" type="button" aria-expanded="false" aria-controls="a4">商品の再入荷予定は確認できますか？</button>
+              <div class="faq__a" id="a4" aria-hidden="true"><div><p>（サンプル文）再入荷の予定は、お知らせできる場合にニュースレターなどでご案内する想定です。確約するものではありません。</p></div></div>
+            </div>
+            <div class="faq__item">
+              <button class="faq__q" type="button" aria-expanded="false" aria-controls="a5">お問い合わせへの返信にはどのくらい時間がかかりますか？</button>
+              <div class="faq__a" id="a5" aria-hidden="true"><div><p>（サンプル文）返信までの目安をご案内する想定の項目です。実際の対応時間は、正式な運用開始時に確定します。</p></div></div>
+            </div>
+          </section>
+
+          <section class="sns" aria-labelledby="snsTitle">
+            <h2 id="snsTitle" class="en">FOLLOW</h2>
+            <ul>
+              <li><button type="button" data-placeholder="Instagramは準備中です（デモサイト）">INSTAGRAM</button></li>
+              <li><button type="button" data-placeholder="Xは準備中です（デモサイト）">X</button></li>
+              <li><button type="button" data-placeholder="YouTubeは準備中です（デモサイト）">YOUTUBE</button></li>
+            </ul>
+            <p>※ SNSアカウントは準備中のため、リンクは設定されていません。</p>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

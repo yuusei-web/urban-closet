@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALL PRODUCTS | URBAN CLOSET</title>
+  <meta name="description" content="URBAN CLOSETの全商品一覧。カテゴリ、価格、新着順で絞り込み・並び替えができます。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+  <main id="main">
+    <div class="wrap">
+      <div class="page-title">
+        <h1 class="en">ALL PRODUCTS</h1>
+        <p>日常に取り入れやすい、モノトーンを基調にした2025年春のラインナップです。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="カテゴリで絞り込み"></div>
+        <div class="sorter">
+          <label for="sortSelect">SORT</label>
+          <select id="sortSelect">
+            <option value="new">新着順</option>
+            <option value="low">価格が安い順</option>
+            <option value="high">価格が高い順</option>
+          </select>
+        </div>
+      </div>
+      <p class="count" id="countLine" aria-live="polite"></p>
+      <div class="grid grid--3" id="productGrid" style="padding-bottom:clamp(64px,9vw,120px)"></div>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
